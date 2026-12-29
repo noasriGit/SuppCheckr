@@ -160,3 +160,5 @@ editorial:
       authorId: suppcheckr-editorial
       changeType: published
       summary: Magnesium cluster publication (explicit approval required before running this script)
+seo:
+  description: "Learn about magnesium, food and supplement sources, elemental amounts, and label terminology. See how SuppCheckr compares products. Educational only."

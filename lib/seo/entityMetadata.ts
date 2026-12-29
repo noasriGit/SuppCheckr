@@ -87,8 +87,8 @@ export function resolveBrandSeo(brand: Brand): {
 
 export function resolveGuideSeo(guide: Guide): { title: string; description: string } {
   return {
-    title: guide.title,
-    description: collapseWhitespace(guide.excerpt),
+    title: guide.seo?.title ?? guide.title,
+    description: collapseWhitespace(guide.seo?.description ?? guide.excerpt),
   };
 }
 

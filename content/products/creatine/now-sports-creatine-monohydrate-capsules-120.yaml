@@ -31,7 +31,7 @@ pricing:
   lastPriceCheckedAt: '2026-06-26'
 retailers:
   - retailerId: vitacost
-    url: https://www.vitacost.com/now-sports-creatine-monohydrate-informed-sport-certified-750-mg-120-capsules
+    url: https://www.vitacost.com/products/now-foods-sports-creatine-monohydrate-120-veg-capsules-0-75-g-per-capsule-485
     isPrimary: true
   - retailerId: amazon
     url: https://www.amazon.com/dp/B0018OADEA
@@ -164,7 +164,7 @@ sources:
   - id: source-now-retailer-price
     title: NOW Sports Creatine Monohydrate 750 mg — Vitacost listing
     publisher: Vitacost
-    url: https://www.vitacost.com/now-sports-creatine-monohydrate-informed-sport-certified-750-mg-120-capsules
+    url: https://www.vitacost.com/products/now-foods-sports-creatine-monohydrate-120-veg-capsules-0-75-g-per-capsule-485
     accessDate: '2026-06-26'
     sourceType: retailer_listing
     supportsClaimIds:

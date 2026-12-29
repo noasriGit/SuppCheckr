@@ -104,3 +104,5 @@ editorial:
       authorId: suppcheckr-editorial
       changeType: published
       summary: Magnesium cluster publication (explicit approval required before running this script)
+seo:
+  description: "Read elemental magnesium amounts, serving sizes, and dietary versus supplemental intake context. NIH-based background, not personalized dosing advice."

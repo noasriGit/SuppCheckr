@@ -36,7 +36,12 @@ export function buildPageMetadata(options: {
           url: canonicalUrl(imageSrc),
           alt: options.image?.alt,
         }
-      : undefined;
+      : {
+          url: canonicalUrl("/social-image"),
+          width: 1200,
+          height: 630,
+          alt: "SuppCheckr — Check the supplement before you buy.",
+        };
 
   return {
     title: { absolute: title },
@@ -48,7 +53,13 @@ export function buildPageMetadata(options: {
       url,
       siteName: siteConfig.name,
       type: "website",
-      ...(socialImage ? { images: [socialImage] } : {}),
+      images: [socialImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [socialImage],
     },
     robots: buildRobots(noindex),
   };

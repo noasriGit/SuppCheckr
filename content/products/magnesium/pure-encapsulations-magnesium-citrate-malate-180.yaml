@@ -10,7 +10,7 @@ images:
     attribution: Placeholder image; label sourced from Vitacost listing (official brand product URL not confirmed)
   label:
     src: null
-    attribution: https://www.vitacost.com/pure-encapsulations-magnesium-180-capsules
+    attribution: https://www.vitacost.com/products/pure-encapsulations-magnesium-citrate-malate-180-capsules-145683
 supplementFacts:
   servingSize: 1 capsule
   servingsPerContainer: 180
@@ -31,7 +31,7 @@ pricing:
   lastPriceCheckedAt: '2026-06-29'
 retailers:
   - retailerId: vitacost
-    url: https://www.vitacost.com/pure-encapsulations-magnesium-180-capsules
+    url: https://www.vitacost.com/products/pure-encapsulations-magnesium-citrate-malate-180-capsules-145683
     isPrimary: true
   - retailerId: amazon
     url: https://www.amazon.com/dp/B0017HSR1Y
@@ -151,7 +151,7 @@ sources:
   - id: label-pure-encapsulations-magnesium-citrate-malate-180
     title: Pure Encapsulations Magnesium (Citrate/Malate) 180 caps — Supplement Facts (Vitacost listing)
     publisher: Vitacost / Pure Encapsulations
-    url: https://www.vitacost.com/pure-encapsulations-magnesium-180-capsules
+    url: https://www.vitacost.com/products/pure-encapsulations-magnesium-citrate-malate-180-capsules-145683
     accessDate: '2026-06-29'
     sourceType: brand_label
     supportsClaimIds:
@@ -161,7 +161,7 @@ sources:
   - id: retailer-pure-encapsulations-magnesium-citrate-malate-180
     title: Pure Encapsulations Magnesium 180 capsules — Vitacost listing (price)
     publisher: Vitacost
-    url: https://www.vitacost.com/pure-encapsulations-magnesium-180-capsules
+    url: https://www.vitacost.com/products/pure-encapsulations-magnesium-citrate-malate-180-capsules-145683
     accessDate: '2026-06-29'
     sourceType: retailer_listing
     supportsClaimIds:
@@ -180,10 +180,8 @@ sources:
 affiliate:
   enabled: true
 seo:
-  title: Pure Encapsulations Magnesium Citrate/Malate Review | SuppCheckr
-  description: >
-    SuppCheckr review of Pure Encapsulations Magnesium (citrate/malate) 180 caps with mixed-form label facts,
-    retailer-sourced Supplement Facts note, and dated price per 100 mg elemental magnesium.
+  title: "Pure Encapsulations Magnesium Citrate/Malate Review | SuppCheckr"
+  description: "Pure Encapsulations Magnesium citrate/malate 180-capsule review: retailer-sourced label facts and dated price per 100 mg elemental magnesium."
 status: published
 isPlaceholder: false
 noindex: false

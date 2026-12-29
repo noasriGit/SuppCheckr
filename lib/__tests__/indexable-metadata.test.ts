@@ -31,6 +31,14 @@ describe("indexable page metadata", () => {
     }
   });
 
+  it("keeps all indexable descriptions and titles within audit limits", () => {
+    for (const page of collectIndexablePageMetadata()) {
+      expect(page.title.length, `${page.path} title`).toBeLessThanOrEqual(70);
+      expect(page.description.length, `${page.path} description`).toBeGreaterThanOrEqual(110);
+      expect(page.description.length, `${page.path} description`).toBeLessThanOrEqual(160);
+    }
+  });
+
   it("keeps priority-page titles and descriptions within search-snippet length", () => {
     const pages = collectIndexablePageMetadata();
     for (const path of PRIORITY_SEO_PATHS) {

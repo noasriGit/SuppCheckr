@@ -4,7 +4,7 @@ import { getSearchIndexEntries } from "@/lib/seo/searchIndex";
 
 export const metadata = buildPageMetadata({
   title: "Search",
-  description: "Search indexable SuppCheckr site pages.",
+  description: "Search published SuppCheckr product reviews, supplement guides, ingredient references, brand profiles, and comparison tables by keyword or product name.",
   path: "/search",
 });
 

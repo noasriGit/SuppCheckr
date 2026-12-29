@@ -35,6 +35,7 @@ export const GuideSchema = GovernanceFieldsSchema.extend({
   title: z.string(),
   categoryId: z.string().nullable().default(null),
   excerpt: z.string().default(""),
+  seo: SeoFieldsSchema.optional(),
   body: z.string().default(""),
   relatedGuideSlugs: z.array(z.string()).default([]),
   sources: z.array(CitationSchema).default([]),

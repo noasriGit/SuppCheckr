@@ -96,13 +96,34 @@ describe("document titles", () => {
     expect(buildRobots(false)).toEqual({ index: true, follow: true });
   });
 
-  it("does not put placeholder product images in social metadata", () => {
+  it("uses the branded share card instead of a placeholder product image", () => {
     const metadata = buildPageMetadata({
       title: "NOW Sports Creatine Monohydrate 750 mg Veg Capsules Review",
       description: "Test",
       path: "/supplements/creatine/products/now-sports-creatine-monohydrate-capsules-120",
       image: { src: "/images/products/placeholder.svg", alt: "placeholder" },
     });
-    expect(metadata.openGraph?.images).toBeUndefined();
+    expect(metadata.openGraph?.images).toEqual([{
+      url: "https://www.suppcheckr.com/social-image",
+      width: 1200,
+      height: 630,
+      alt: "SuppCheckr — Check the supplement before you buy.",
+    }]);
+    expect(JSON.stringify(metadata.twitter)).toContain("summary_large_image");
+    expect(JSON.stringify(metadata)).not.toContain("placeholder.svg");
+  });
+
+  it("keeps a real product image when one is provided", () => {
+    const metadata = buildPageMetadata({
+      title: "Product review",
+      description: "Review of the cited product label.",
+      path: "/supplements/example/products/example",
+      image: { src: "/images/products/example.jpg", alt: "Example product" },
+    });
+    expect(metadata.openGraph?.images).toEqual([{
+      url: "https://www.suppcheckr.com/images/products/example.jpg",
+      alt: "Example product",
+    }]);
+    expect(metadata.twitter?.images).toEqual(metadata.openGraph?.images);
   });
 });

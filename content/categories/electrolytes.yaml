@@ -134,10 +134,8 @@ sources:
     sourceType: FDA
     supportsClaimIds: []
 seo:
-  title: Electrolyte Supplements — Compare & Review
-  description: >
-    SuppCheckr hub for electrolyte drink mixes — label comparisons for sodium, potassium, magnesium, sugar, and price per
-    serving. Educational only; not medical advice.
+  title: "Electrolyte Supplements — Compare & Review"
+  description: "Compare electrolyte drink mixes by sodium, potassium, magnesium, sugar, testing, and price per serving. Browse educational reviews and label guides."
 status: published
 isPlaceholder: false
 noindex: false

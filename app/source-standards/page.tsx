@@ -4,7 +4,7 @@ import { LegalPageLayout, ProseSection } from "@/components/legal/LegalPageLayou
 
 export const metadata = buildPageMetadata({
   title: "Source Standards",
-  description: "How SuppCheckr evaluates and tiers sources for supplement reviews.",
+  description: "Learn how SuppCheckr evaluates product labels, research references, certification listings, and retailer sources, with clear limits on marketing claims.",
   path: "/source-standards",
 });
 

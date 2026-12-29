@@ -200,3 +200,5 @@ editorial:
       authorId: suppcheckr-editorial
       changeType: published
       summary: Magnesium cluster publication (explicit approval required before running this script)
+seo:
+  description: "Compare magnesium labels by form, elemental dose, serving size, testing, additives, and dated price. Educational guidance without product rankings."

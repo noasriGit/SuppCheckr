@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "Accessibility Statement",
-  description: "SuppCheckr accessibility commitment and feedback.",
+  description: "Read SuppCheckr’s accessibility commitment, available site features, known limitations, and how to report barriers or request help using the website.",
   path: "/accessibility",
 });
 

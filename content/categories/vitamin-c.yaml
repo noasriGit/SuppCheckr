@@ -102,7 +102,8 @@ sources:
     accessDate: '2026-07-07'
     sourceType: FDA
     supportsClaimIds: []
-seo: {}
+seo:
+  description: Compare vitamin C forms, labeled doses, testing documentation, and dated prices. Browse product reviews and educational guides to reading labels.
 status: published
 isPlaceholder: false
 noindex: false

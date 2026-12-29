@@ -182,10 +182,8 @@ sources:
 affiliate:
   enabled: false
 seo:
-  title: Klean Athlete Klean Magnesium Review | SuppCheckr
-  description: >
-    SuppCheckr review of Klean Athlete Klean Magnesium (90 veg caps) with glycinate label facts, NSF Certified for
-    Sport citation, and dated manual pricing per 100 mg elemental magnesium.
+  title: "Klean Athlete Klean Magnesium Review | SuppCheckr"
+  description: "Klean Athlete Klean Magnesium review: glycinate label facts, NSF Certified for Sport documentation, and dated price per 100 mg elemental magnesium."
 status: published
 isPlaceholder: false
 noindex: false

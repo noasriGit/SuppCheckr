@@ -1,9 +1,8 @@
-import { siteConfig } from "./site";
 
 export const seoTemplates = {
   home: {
     title: "SuppCheckr | Check the Supplement Before You Buy",
-    description: siteConfig.description,
+    description: "Compare supplements by label transparency, serving size, testing, ingredients, and dated value. Explore product reviews and educational guides on SuppCheckr.",
   },
   supplementsIndex: {
     title: "Supplement Categories",

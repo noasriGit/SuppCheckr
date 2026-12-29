@@ -4,8 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "Privacy Policy",
-  description:
-    "How SuppCheckr may collect, use, and protect information when you use the site.",
+  description: "Read how SuppCheckr handles information, analytics, affiliate links, cookies, and privacy questions when you browse our supplement comparison website.",
   path: "/privacy-policy",
 });
 

@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "Editorial Policy",
-  description: "SuppCheckr editorial standards, independence, and review process.",
+  description: "Read SuppCheckr’s editorial standards for supplement reviews, source selection, corrections, affiliate independence, and conservative health language.",
   path: "/editorial-policy",
 });
 

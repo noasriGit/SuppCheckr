@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "About SuppCheckr",
-  description: "About SuppCheckr — an evidence-aware supplement comparison platform.",
+  description: "Learn about SuppCheckr, an independent supplement comparison site focused on label facts, testing transparency, editorial standards, and dated value.",
   path: "/about",
 });
 

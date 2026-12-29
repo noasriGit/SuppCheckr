@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "Contact",
-  description: "Contact SuppCheckr for corrections, feedback, and general questions.",
+  description: "Contact SuppCheckr about corrections, accessibility, editorial feedback, brand submissions, or general questions. Find the appropriate contact details.",
   path: "/contact",
 });
 

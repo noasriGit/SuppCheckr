@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "Corrections Policy",
-  description: "How to report errors on SuppCheckr and what we review.",
+  description: "Learn how to report factual errors, outdated labels, pricing discrepancies, and broken links to SuppCheckr, and how our editorial team reviews corrections.",
   path: "/corrections-policy",
 });
 

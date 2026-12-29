@@ -120,3 +120,5 @@ editorial:
       authorId: suppcheckr-editorial
       changeType: published
       summary: Magnesium cluster publication (explicit approval required before running this script)
+seo:
+  description: "Read NIH-based magnesium safety context: digestive effects, kidney cautions, and medication interactions. Educational information, not medical advice."

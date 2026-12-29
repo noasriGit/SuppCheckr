@@ -4,8 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = buildPageMetadata({
   title: "Terms of Use",
-  description:
-    "Terms governing your use of SuppCheckr supplement comparison and informational content.",
+  description: "Read the terms governing use of SuppCheckr’s supplement comparisons, educational content, affiliate links, and product information, including limitations.",
   path: "/terms-of-use",
 });
 

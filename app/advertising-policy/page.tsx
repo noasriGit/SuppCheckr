@@ -3,8 +3,7 @@ import { LegalPageLayout, ProseSection } from "@/components/legal/LegalPageLayou
 
 export const metadata = buildPageMetadata({
   title: "Advertising Policy",
-  description:
-    "How SuppCheckr handles ad placeholders, future advertising, and editorial separation.",
+  description: "Read how SuppCheckr handles advertising placeholders, future ad placements, and editorial independence. Live advertising scripts are currently disabled.",
   path: "/advertising-policy",
 });
 

@@ -100,7 +100,8 @@ sources:
     accessDate: '2026-06-26'
     sourceType: FDA
     supportsClaimIds: []
-seo: {}
+seo:
+  description: Compare magnesium forms, elemental doses, testing documentation, and dated prices. Browse product reviews and educational guides to reading labels.
 status: published
 isPlaceholder: false
 noindex: false

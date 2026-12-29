@@ -3,8 +3,7 @@ import { LegalPageLayout, ProseSection } from "@/components/legal/LegalPageLayou
 
 export const metadata = buildPageMetadata({
   title: "Medical Disclaimer",
-  description:
-    "SuppCheckr provides educational supplement information only—not medical advice.",
+  description: "Understand the limits of SuppCheckr’s educational supplement content, when to seek professional advice, and why our scores are not medical recommendations.",
   path: "/medical-disclaimer",
 });
 

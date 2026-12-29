@@ -211,10 +211,8 @@ sources:
 affiliate:
   enabled: true
 seo:
-  title: Liquid I.V. Hydration Multiplier Lemon Lime 16ct Review | SuppCheckr
-  description: >
-    SuppCheckr review of Liquid I.V. Hydration Multiplier Lemon Lime (16 sticks) with sodium, potassium, sugar label
-    facts and dated price per serving. Magnesium not disclosed on US panel.
+  title: "Liquid I.V. Hydration Multiplier Lemon Lime 16ct Review | SuppCheckr"
+  description: "Liquid I.V. Lemon Lime 16-stick review: sodium, potassium, sugar, and dated price per serving. Magnesium is not disclosed on the cited US label."
 status: published
 isPlaceholder: false
 noindex: false
