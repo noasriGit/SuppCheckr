@@ -50,6 +50,7 @@ export function buildOrganizationJsonLd(): JsonLdObject {
     url: CANONICAL_ORIGIN,
     description: siteConfig.description,
     email: siteConfig.contactEmail,
+    logo: canonicalUrl("/apple-touch-icon.png"),
   };
 }
 
@@ -169,7 +170,55 @@ export function buildProductJsonLd(options: {
   return withContext(node);
 }
 
-function buildArticleJsonLd(options: {
+export function buildCollectionJsonLd(options: {
+  name: string;
+  path: string;
+  items: JsonLdObject[];
+}): JsonLdObject {
+  const url = canonicalUrl(options.path);
+  return withContext({
+    "@type": "CollectionPage",
+    "@id": url,
+    url,
+    name: options.name,
+    isPartOf: { "@id": WEBSITE_ID },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: options.items.length,
+      itemListElement: options.items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item,
+      })),
+    },
+  });
+}
+
+export function buildProductCollectionJsonLd(options: {
+  name: string;
+  path: string;
+  products: Product[];
+  brands: Brand[];
+  categories: Category[];
+}): JsonLdObject {
+  const items = options.products.flatMap((product) => {
+    const category = options.categories.find((entry) => entry.id === product.categoryId);
+    if (!category || !isIndexable(category)) return [];
+    const node = buildProductJsonLd({
+      product,
+      brand: options.brands.find((entry) => entry.id === product.brandId),
+      category,
+      path: `/supplements/${category.slug}/products/${product.slug}`,
+    });
+    if (!node) return [];
+    delete node["@context"];
+    node["@id"] = `${node.url}#product`;
+    return [node];
+  });
+  return buildCollectionJsonLd({ ...options, items });
+}
+
+export function buildArticleJsonLd(options: {
   headline: string;
   description?: string;
   path: string;

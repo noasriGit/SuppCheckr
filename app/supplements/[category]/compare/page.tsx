@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildProductCollectionJsonLd } from "@/lib/seo/jsonld";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { buildPageMetadata, entityNoindex } from "@/lib/seo/metadata";
@@ -84,6 +86,13 @@ export default async function CategoryComparePage({
       }
     >
       <PageContainer className="py-0">
+        <JsonLd data={isIndexable(comparison) ? buildProductCollectionJsonLd({
+          name: comparison.title,
+          path: `/supplements/${categorySlug}/compare`,
+          products: [...products].sort((a, b) => b.rating.overallScore - a.rating.overallScore),
+          brands,
+          categories: getCategories(),
+        }) : null} />
         <Breadcrumbs
           items={[
             { label: "Home", href: "/" },

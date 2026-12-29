@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildProductCollectionJsonLd } from "@/lib/seo/jsonld";
 import { notFound } from "next/navigation";
 import { buildPageMetadata, entityNoindex } from "@/lib/seo/metadata";
 import { resolveBrandSeo } from "@/lib/seo/entityMetadata";
@@ -56,6 +58,13 @@ export default async function BrandPage({
 
   return (
     <PageContainer>
+      <JsonLd data={isIndexable(brand) ? buildProductCollectionJsonLd({
+        name: `${brand.name} supplement reviews`,
+        path: `/brands/${brandSlug}`,
+        products,
+        brands: [brand],
+        categories: getCategories(),
+      }) : null} />
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },

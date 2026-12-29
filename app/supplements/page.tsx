@@ -1,3 +1,6 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildCollectionJsonLd } from "@/lib/seo/jsonld";
+import { canonicalUrl } from "@/lib/seo/canonical";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { seoTemplates } from "@/config/seo";
@@ -23,6 +26,15 @@ export default function SupplementsIndexPage() {
 
   return (
     <PageContainer>
+      <JsonLd data={buildCollectionJsonLd({
+        name: "Supplement categories",
+        path: "/supplements",
+        items: categories.map((category) => ({
+          "@type": "CollectionPage",
+          name: category.pluralName,
+          url: canonicalUrl(`/supplements/${category.slug}`),
+        })),
+      })} />
       <h1 className="text-3xl font-bold text-heading">Supplement categories</h1>
       <p className="mt-3 max-w-2xl text-foreground">
         Each published SuppCheckr category combines ingredient context, guides, product reviews,

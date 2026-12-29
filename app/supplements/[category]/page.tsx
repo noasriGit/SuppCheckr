@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildProductCollectionJsonLd } from "@/lib/seo/jsonld";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { buildPageMetadata, entityNoindex } from "@/lib/seo/metadata";
@@ -19,6 +21,7 @@ import { AdSlot } from "@/components/monetization/AdSlot";
 import {
   getCategoryBySlug,
   getCategories,
+  getBrands,
   getActiveProductsByCategory,
   getGuideBySlug,
   getCategoryComparison,
@@ -81,6 +84,13 @@ export default async function CategoryPage({
       sidebar={<AdSlot slotId="sidebarDesktop" pathname={`/supplements/${categorySlug}`} />}
     >
       <PageContainer className="py-0">
+        <JsonLd data={isIndexable(category) ? buildProductCollectionJsonLd({
+          name: category.pluralName,
+          path: `/supplements/${categorySlug}`,
+          products,
+          brands: getBrands(),
+          categories: getCategories(),
+        }) : null} />
         <Breadcrumbs
           items={[
             { label: "Home", href: "/" },

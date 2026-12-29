@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildArticleJsonLd } from "@/lib/seo/jsonld";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { PageContainer } from "@/components/layout/SiteChrome";
@@ -7,6 +9,10 @@ import {
   getDefaultScoringProfile,
   getScoringProfiles,
 } from "@/lib/content/loader";
+
+// Publication and content revision dates from the methodology page history.
+const DATE_PUBLISHED = "2026-06-26";
+const DATE_MODIFIED = "2026-09-17";
 
 export const metadata = buildPageMetadata({
   title: "Review Methodology",
@@ -42,7 +48,18 @@ export default function MethodologyPage() {
 
   return (
     <PageContainer>
+      <JsonLd data={buildArticleJsonLd({
+        headline: "Review methodology",
+        description: "How SuppCheckr scores supplements using transparent, category-aware criteria including label clarity, testing, and value.",
+        path: "/methodology",
+        datePublished: DATE_PUBLISHED,
+        dateModified: DATE_MODIFIED,
+      })} />
       <h1 className="text-3xl font-bold text-heading">Review methodology</h1>
+      <p className="mt-3 text-xs text-muted">
+        Published: <time dateTime={DATE_PUBLISHED}>{DATE_PUBLISHED}</time> · Last updated:{" "}
+        <time dateTime={DATE_MODIFIED}>{DATE_MODIFIED}</time>
+      </p>
       <p className="mt-4 max-w-3xl text-foreground">
         SuppCheckr assigns a score out of 100 using weighted editorial criteria. Scores
         summarize label transparency, dose clarity, formula quality, testing evidence,
