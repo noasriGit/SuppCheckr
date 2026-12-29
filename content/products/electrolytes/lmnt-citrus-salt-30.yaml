@@ -165,7 +165,7 @@ claims:
       - brand-lmnt-citrus-salt-30-page
   - id: lmnt-citrus-sodium-safety
     text: >
-      According to NIH ODS materials, high sodium intake may be a concern for some people, including those managing blood
+      According to NIH MedlinePlus, high sodium intake may be a concern for some people, including those managing blood
       pressure or kidney disease — general safety context only.
     claimType: safety_context
     claimRiskLevel: medium
@@ -209,10 +209,10 @@ sources:
     supportsClaimIds:
       - lmnt-citrus-price-per-serving
   - id: nih-sodium-hp-lmnt-citrus-salt-30
-    title: Sodium — Health Professional Fact Sheet
-    publisher: NIH Office of Dietary Supplements
-    url: https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/
-    accessDate: '2026-07-15'
+    title: Sodium in diet — MedlinePlus Medical Encyclopedia
+    publisher: NIH National Library of Medicine (MedlinePlus)
+    url: https://medlineplus.gov/ency/article/002415.htm
+    accessDate: '2026-12-29'
     sourceType: NIH
     supportsClaimIds:
       - lmnt-citrus-sodium-safety

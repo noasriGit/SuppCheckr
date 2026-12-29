@@ -69,9 +69,9 @@ describe("GuideMarkdown", () => {
 
   it("renders external links with safe rel attributes", () => {
     const html = renderMarkdown(
-      "NIH materials: [Sodium fact sheet](https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/).",
+      "NIH materials: [Sodium in diet](https://medlineplus.gov/ency/article/002415.htm).",
     );
-    expect(html).toContain('href="https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/"');
+    expect(html).toContain('href="https://medlineplus.gov/ency/article/002415.htm"');
     expect(html).toContain('rel="noopener noreferrer"');
     expect(html).toContain('target="_blank"');
     expect(html).not.toContain("data-internal-link");
