@@ -14,7 +14,7 @@ body: |
 
   ## Core electrolyte minerals (high level)
 
-  According to NIH Office of Dietary Supplements materials, key electrolyte-related minerals include:
+  According to NIH materials, key electrolyte-related minerals include:
 
   - **Sodium** — involved in fluid balance and nerve and muscle function
   - **Potassium** — involved in fluid balance, nerve transmission, and muscle contraction
@@ -123,10 +123,10 @@ relatedGuideSlugs:
   - electrolyte-powder-vs-tablets
 sources:
   - id: guide-what-elec-nih-sodium
-    title: Sodium — Health Professional Fact Sheet
-    publisher: NIH Office of Dietary Supplements
-    url: https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/
-    accessDate: '2026-07-15'
+    title: Sodium in diet — MedlinePlus Medical Encyclopedia
+    publisher: NIH National Library of Medicine (MedlinePlus)
+    url: https://medlineplus.gov/ency/article/002415.htm
+    accessDate: '2026-12-29'
     sourceType: NIH
     supportsClaimIds: []
   - id: guide-what-elec-nih-potassium

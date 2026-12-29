@@ -109,10 +109,10 @@ relatedGuideSlugs:
   - electrolyte-powder-vs-tablets
 sources:
   - id: guide-choose-elec-nih-sodium
-    title: Sodium — Health Professional Fact Sheet
-    publisher: NIH Office of Dietary Supplements
-    url: https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/
-    accessDate: '2026-07-15'
+    title: Sodium in diet — MedlinePlus Medical Encyclopedia
+    publisher: NIH National Library of Medicine (MedlinePlus)
+    url: https://medlineplus.gov/ency/article/002415.htm
+    accessDate: '2026-12-29'
     sourceType: NIH
     supportsClaimIds: []
   - id: guide-choose-elec-nih-potassium

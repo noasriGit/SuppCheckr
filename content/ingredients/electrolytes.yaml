@@ -17,8 +17,8 @@ aliases:
   - Electrolyte drink mix
 evidenceSummary: >
   Electrolytes commonly refer to minerals such as sodium, potassium, magnesium, calcium, and chloride that play roles in
-  normal body processes, including fluid balance and nerve and muscle function. According to NIH Office of Dietary
-  Supplements materials, sodium, potassium, and magnesium are found in foods and may also appear in electrolyte drink
+  normal body processes, including fluid balance and nerve and muscle function. According to NIH
+  materials, sodium, potassium, and magnesium are found in foods and may also appear in electrolyte drink
   mixes, powders, tablets, and beverages. Calcium and chloride appear on some — but not all — product labels as separate
   mg lines. Product labels vary widely in sodium level (from tens to thousands of mg per serving), potassium and magnesium
   amounts, sugar content, sweeteners, and serving format (stick, tablet, scoop). Comparing products requires checking how
@@ -28,7 +28,7 @@ evidenceSummary: >
   products for dehydration treatment, illness recovery, hangover prevention, cramp prevention, athletic performance
   outcomes, pregnancy, children, or any medical condition.
 typicalDosageRange: >
-  NIH health-professional materials publish Adequate Intakes (AIs) and related guidance for sodium, potassium, and
+  NIH materials publish Adequate Intakes (AIs) and related guidance for sodium, potassium, and
   magnesium by age, sex, and life stage. Electrolyte drink mix serving sizes and mineral amounts per serving differ
   widely by brand and formula — from high-sodium, sugar-free sticks to sugar-containing hydration mixes. Dietary intake
   from food plus any supplemental or drink-mix intake should be considered together. This page does not prescribe a
@@ -62,10 +62,10 @@ relatedGuideSlugs:
   - electrolyte-powder-vs-tablets
 sources:
   - id: nih-sodium-hp
-    title: Sodium — Health Professional Fact Sheet
-    publisher: NIH Office of Dietary Supplements
-    url: https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/
-    accessDate: '2026-07-07'
+    title: Sodium in diet — MedlinePlus Medical Encyclopedia
+    publisher: NIH National Library of Medicine (MedlinePlus)
+    url: https://medlineplus.gov/ency/article/002415.htm
+    accessDate: '2026-12-29'
     sourceType: NIH
     supportsClaimIds: []
   - id: nih-potassium-hp

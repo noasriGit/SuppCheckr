@@ -32,7 +32,7 @@ comparisonCtaLabel: Compare electrolyte supplements
 exploreCategoryHeading: Explore electrolyte content
 intro: >
   Electrolyte drink mixes and supplements vary widely in sodium, potassium, magnesium, calcium, chloride, sugar,
-  sweeteners, serving format, and price. According to NIH Office of Dietary Supplements materials, sodium, potassium,
+  sweeteners, serving format, and price. According to NIH materials, sodium, potassium,
   and magnesium play roles in normal body processes including fluid balance — but retail electrolyte products are not
   standardized and labels differ materially between brands. SuppCheckr compares publicly available label information and
   source quality; we do not rank products for medical suitability, dehydration treatment, illness recovery, or athletic
@@ -106,10 +106,10 @@ featuredProductIds:
   - electrolytes-thorne-catalyte-lemon-lime-30-servings
 sources:
   - id: cat-nih-sodium-hp
-    title: Sodium — Health Professional Fact Sheet
-    publisher: NIH Office of Dietary Supplements
-    url: https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/
-    accessDate: '2026-07-15'
+    title: Sodium in diet — MedlinePlus Medical Encyclopedia
+    publisher: NIH National Library of Medicine (MedlinePlus)
+    url: https://medlineplus.gov/ency/article/002415.htm
+    accessDate: '2026-12-29'
     sourceType: NIH
     supportsClaimIds: []
   - id: cat-nih-potassium-hp

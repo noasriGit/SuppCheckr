@@ -40,8 +40,8 @@ body: |
   LMNT lists **1,000 mg sodium** per stick — roughly double the **500 mg sodium** listed on Liquid I.V. Hydration
   Multiplier Lemon Lime sticks in cited Nutrition Facts.
 
-  Sodium is an essential mineral involved in normal body processes, including fluid balance, according to NIH Office of
-  Dietary Supplements materials. High supplemental sodium may be inappropriate for some people, including those managing
+  Sodium is an essential mineral involved in normal body processes, including fluid balance, according to NIH MedlinePlus
+  materials. High supplemental sodium may be inappropriate for some people, including those managing
   blood pressure, kidney disease, heart disease, fluid restrictions, or certain medications. LMNT's higher sodium per
   serving is a **label fact**, not a universal recommendation.
 
@@ -179,10 +179,10 @@ sources:
     sourceType: brand_label
     supportsClaimIds: []
   - id: guide-lmnt-vs-liv-nih-sodium
-    title: Sodium — Health Professional Fact Sheet
-    publisher: NIH Office of Dietary Supplements
-    url: https://ods.od.nih.gov/factsheets/Sodium-HealthProfessional/
-    accessDate: '2026-07-15'
+    title: Sodium in diet — MedlinePlus Medical Encyclopedia
+    publisher: NIH National Library of Medicine (MedlinePlus)
+    url: https://medlineplus.gov/ency/article/002415.htm
+    accessDate: '2026-12-29'
     sourceType: NIH
     supportsClaimIds: []
   - id: guide-lmnt-vs-liv-nih-potassium
